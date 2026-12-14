@@ -6,6 +6,7 @@ citation: "Gillet, L., & Kubinyi, E. (2025). Redefining Parenting and Family –
 articleUrl: "https://econtent.hogrefe.com/doi/10.1027/1016-9040/a000552"
 ---
 
+- [Parents](https://www.parents.fr/etre-parent/famille/pet-parenting-nos-chiens-et-nos-chats-sont-ils-comme-nos-enfants-1156744) - Pet-parenting : nos chiens et nos chats deviennent-ils nos enfants ?
 - [The Conversation FR](https://theconversation.com/sommes-nous-les-parents-de-nos-chiens-ou-de-nos-chats-283426) - Sommes‑nous les parents de nos chiens ou de nos chats ?
 - [Courrier international](https://www.courrierinternational.com/article/etude-les-animaux-de-compagnie-sont-ils-vraiment-responsables-de-la-crise-de-la-natalite_238668) - Les animaux de compagnie sont-ils vraiment responsables de la crise démographique ?
 - [RTL](https://www.rtl.fr/programmes/les-animaux/7900510959-les-pet-parents-des-parents-comme-les-autres) - Les pet-parents, des parents comme les autres ?
